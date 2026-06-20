@@ -1,0 +1,54 @@
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.02);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeInUp 0.35s ease both;
+}
+
+.checklist-item {
+  transition: transform var(--transition-medium), box-shadow var(--transition-medium), border-color var(--transition-medium), background-color var(--transition-medium), opacity var(--transition-medium);
+}
+
+.checklist-item:hover {
+  transform: translateY(-1px);
+}
+
+.checklist-item.dragging {
+  opacity: 0.6;
+  transform: scale(0.98);
+  border-color: var(--color-primary);
+}
+
+.filter-badge,
+.button,
+.action-button,
+.input-field,
+.edit-input {
+  transition: background-color var(--transition-medium), border-color var(--transition-medium), box-shadow var(--transition-medium), color var(--transition-medium), transform var(--transition-medium);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

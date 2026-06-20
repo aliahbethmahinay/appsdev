@@ -1,0 +1,51 @@
+@media (max-width: 767px) {
+  .app {
+    padding: var(--space-md) var(--space-sm) var(--space-2xl);
+  }
+
+  .header-content,
+  .app__main {
+    width: 100%;
+  }
+
+  .add-form__group {
+    grid-template-columns: 1fr;
+  }
+
+  .button {
+    width: 100%;
+  }
+
+  .stats-container {
+    grid-template-columns: 1fr;
+  }
+
+  .checklist-item {
+    grid-template-columns: auto 1fr;
+  }
+
+  .checklist-item__actions {
+    justify-content: flex-end;
+    width: 100%;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .app {
+    padding: var(--space-lg) var(--space-md) var(--space-2xl);
+  }
+
+  .filter-bar {
+    justify-content: space-between;
+  }
+}
+
+@media (min-width: 1024px) {
+  .app {
+    padding: var(--space-3xl) var(--space-3xl) var(--space-3xl);
+  }
+
+  .footer-actions__container {
+    justify-content: flex-end;
+  }
+}
